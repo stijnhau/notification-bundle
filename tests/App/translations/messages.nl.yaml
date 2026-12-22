@@ -1,0 +1,3 @@
+race_won: "%player% heeft gewonnen"
+race_report: "%winner%, %weather%, %laps%"
+rain: regen
